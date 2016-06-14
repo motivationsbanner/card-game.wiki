@@ -1,0 +1,1 @@
+Folgend werden alle Minions angezeigt.
