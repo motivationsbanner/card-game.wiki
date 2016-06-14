@@ -1,0 +1,1 @@
+Zauber können nur während dem eigenen Zug verwendet werden. Sie benötigen auch eine Voraussetzung um aktiviert zu werden. Einige Zauber können verbündete Minions Buffen oder feindlichen Minions Schaden zufügen.
