@@ -1,0 +1,1 @@
+![Minion übersicht](http://i.imgur.com/wi9R1N3.png)
