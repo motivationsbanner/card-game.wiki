@@ -1,0 +1,1 @@
+Das Ziel des Spiels ist es die Lebenspunkte des Gegners durch angriffe eines Minions oder durch Zauber auf 0 zu bringen.
