@@ -1,0 +1,2 @@
+Das Spielfeld besteht aus der eigenen Seite auf der sich 2 Reihen befinden. In die Reihe näher an der untersten Seite werden die Fernkampf Minions ausgespielt auf der Reihe näher zur Mitte werden die Nahkampf Minions ausgespielt. Das Ganze ist dann gespiegelt für den Gegner. 
+![Spielfeld](http://i.imgur.com/TlT5umK.png)
