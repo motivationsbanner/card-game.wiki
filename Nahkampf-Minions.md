@@ -1,0 +1,1 @@
+Hier sind alle Nahkampf Minions aufgeführt:
