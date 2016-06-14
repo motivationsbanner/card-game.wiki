@@ -1,0 +1,1 @@
+Hier werden alle Zauber aufgeführt:
