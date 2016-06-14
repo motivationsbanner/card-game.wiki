@@ -1,0 +1,1 @@
+Das Cardgame ist ein typisches Kartenspiel bei dem es darum geht in einem 1v1 Duell die Lebenspunkte des Feindes auf 0 herunterzubringen. Das Interessante an diesem Kartenspiel ist, dass das Spielfeld in zwei Reihen aufgeteilt ist.
