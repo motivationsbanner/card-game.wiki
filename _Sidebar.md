@@ -1,3 +1,4 @@
+# Intro
 * [Intro](https://github.com/card-game-dev/card-game/wiki/Intro)
 
 # Grundlegendes 
@@ -10,8 +11,7 @@
 * [Zauber Verwenden](https://github.com/card-game-dev/card-game/wiki/Zauber-verwenden)
 
 # Karten
-* [Bogenschütze](https://github.com/card-game-dev/card-game/wiki/Bogensch%C3%BCtze)
-* [Armbrustschütze](https://github.com/card-game-dev/card-game/wiki/Armbrustsch%C3%BCtze)
+## Nahkampfminions
 * [Bauer](https://github.com/card-game-dev/card-game/wiki/Bauer)
 * [Huhn](https://github.com/card-game-dev/card-game/wiki/Huhn)
 * [Hund](https://github.com/card-game-dev/card-game/wiki/Hund)
@@ -20,10 +20,15 @@
 * [Nashornreiter](https://github.com/card-game-dev/card-game/wiki/Nashornreiter)
 * [Schwertkämpfer](https://github.com/card-game-dev/card-game/wiki/Schwertk%C3%A4mpfer)
 * [Soldat](https://github.com/card-game-dev/card-game/wiki/Soldat)
+
+## Fernkampfminions
+* [Bogenschütze](https://github.com/card-game-dev/card-game/wiki/Bogensch%C3%BCtze)
+* [Armbrustschütze](https://github.com/card-game-dev/card-game/wiki/Armbrustsch%C3%BCtze)
+
+## Zauber
 * [Schildwand](https://github.com/card-game-dev/card-game/wiki/Schildwand)
 * [Pfeilhagel](https://github.com/card-game-dev/card-game/wiki/Pfeilhagel)
 * [Bücherwissen](https://github.com/card-game-dev/card-game/wiki/B%C3%BCcherwissen)
 * [Gnadenstoss](https://github.com/card-game-dev/card-game/wiki/Gnadenstoss)
 * [Motivationsbanner](https://github.com/card-game-dev/card-game/wiki/Motivationsbanner)
-
 
