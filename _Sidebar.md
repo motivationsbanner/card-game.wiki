@@ -1,5 +1,5 @@
-# Grundlegendes
-* [Intro](https://github.com/card-game-dev/card-game/wiki/Intro)
+*[Intro](https://github.com/card-game-dev/card-game/wiki/Intro)
+# Grundlegendes 
 * [Spielablauf](https://github.com/card-game-dev/card-game/wiki/Spielablauf)
 * [Spielfeld](https://github.com/card-game-dev/card-game/wiki/Spielfeld)
 * [Spielziel](https://github.com/card-game-dev/card-game/wiki/Spielziel)
