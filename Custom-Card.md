@@ -49,7 +49,7 @@ module.exports = Bauer;
 ```
 
 
-Add own implementations of [Play Conditions](https://github.com/card-game-dev/card-game/wiki/Play-Condition).
+Add own implementations of [Play Conditions](https://github.com/card-game-dev/card-game/wiki/Play-Conditions).
 
 Add own implementations of [Card Action](https://github.com/card-game-dev/card-game/wiki/Card-Action).
 
