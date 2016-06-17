@@ -4,6 +4,6 @@ Angriff: 5
 
 Leben: 5
 
-Text: Der Kavallerist ist eine sehr starke Person
-.
+Text: Der Kavallerist ist eine sehr starke Person.
+
 Voraussetzung: Der eigene Held darf maximal 10 Lifepoints haben.
