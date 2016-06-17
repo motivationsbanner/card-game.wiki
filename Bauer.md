@@ -6,4 +6,4 @@ Leben: 1
 
 Text: Eine jämmerliche Person
 
-Voraussetzung: Keine
+Voraussetzung: Der Bauer darf keine Forderungen Stellen er kämpft wann man es ihm sagt.
