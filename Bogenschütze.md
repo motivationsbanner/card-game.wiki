@@ -1,6 +1,6 @@
 ![Bogenschütze](https://raw.githubusercontent.com/card-game-dev/card-game/master/htdocs/images/bogensch%C3%BCtze.png)
 
-Angriff: 2
+Angriff: 1
 
 Leben: 1 
 
