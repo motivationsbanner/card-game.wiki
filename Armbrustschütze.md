@@ -4,6 +4,4 @@ Angriff: 3
 
 Leben: 1 
 
-Text: Der Armbrustschütze verfügt über eine sehr starke Armbrust.
-
-Voraussetzung: Es müssen mindestens 2 verbündete Minions in der Nahkampf Reihe sein.
+Text: Der Armbrustschütze verfügt über eine sehr starke Armbrust. Mindestens 2 verbündete Minions in der Nahkampfreihe
