@@ -4,4 +4,4 @@ Angriff: 1
 
 Leben: 1
 
-Text: Eine jämmerliche Person. Der Bauer darf keine Forderungen Stellen er kämpft wann man es ihm sagt.
+Text: Der Bauer darf keine Forderungen Stellen er kämpft wann man es ihm sagt.
