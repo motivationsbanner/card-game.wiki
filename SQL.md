@@ -1,1 +1,0 @@
-[SQL](https://codeforgeek.com/2015/01/nodejs-mysql-tutorial/)
