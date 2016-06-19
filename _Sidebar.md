@@ -36,9 +36,6 @@
 * [Langschwert](https://github.com/card-game-dev/card-game/wiki/Langschwert)
 * [Rüstung](https://github.com/card-game-dev/card-game/wiki/R%C3%BCstung)
 
-## MISC
-* [SQL](https://github.com/card-game-dev/card-game/wiki/SQL)
-
 ## Create Custom Cards
 * [Basics](https://github.com/card-game-dev/card-game/wiki/Custom-Card)
 * [Play Conditions](https://github.com/card-game-dev/card-game/wiki/Play-Conditions)
