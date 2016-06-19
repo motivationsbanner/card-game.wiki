@@ -4,6 +4,4 @@ Angriff: 2
 
 Leben: 2
 
-Text: Mit seinem langen Schwert tötet der Schwertkämpfer fast jeden.
-
-Voraussetzung: Es darf kein Fernkämpfer auf dem Spielfeld sein.
+Text:  Mit seinem langen Schwert tötet der Schwertkämpfer fast jeden. Kein Fernkämpfer auf dem Spielfeld.
