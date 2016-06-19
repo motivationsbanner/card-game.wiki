@@ -2,8 +2,6 @@
 
 Angriff: 0
 
-Leben: 2
+Leben: 3
 
-Text: Ein Huhn ist fett und bereit um geschlachtet zu werden.
-
-Voraussetzung: Es dürfen keine Minions auf dem Feld sein mit 5 oder mehr Angriff.
+Text: Ein Huhn ist fett und bereit um geschlachtet zu werden.Es nimmt jede Runde +1 Health zu. Keine Minions mit mehr als 5 Angriff.
