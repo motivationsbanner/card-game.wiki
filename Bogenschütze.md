@@ -6,4 +6,3 @@ Leben: 1
 
 Text: Der feige Bogenschütze versteckt sich nur auf den Bäumen.
 
-Voraussetzung: Keine Voraussetzungen
