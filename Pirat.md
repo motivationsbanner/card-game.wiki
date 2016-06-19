@@ -2,5 +2,4 @@
 
 * Angriff: 2
 * Leben: 5
-* Text: Der Pirat ist ein gefürchteter Seefahrer
-* Voraussetzung: Der Pirat tritt nur auf wenn der Feind mindestens 4 Karten auf der Hand hat.
+* Text: Der Pirat ist ein gefürchteter Seefahrer. Der Pirat tritt nur auf wenn der Feind mindestens 4 Karten auf der Hand hat.
