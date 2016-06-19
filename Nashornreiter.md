@@ -4,6 +4,4 @@ Angriff: 2
 
 Leben: 5
 
-Text: Diese Soldaten kommen aus dem Fernen Osten und piksen nicht nur gerne mit ihrem Speer sondern spiessen dich auch gern mit dem Horn auf.
-
-Voraussetzung: Es muss in diesem Zug mindestens 1 verbündetes Minion gestorben sein.
+Text: Nashornreiter piksen gerne herum. Mindestens 1 verbündetes Minion in dieser Runde gestorben.
