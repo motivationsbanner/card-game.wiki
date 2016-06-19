@@ -6,4 +6,4 @@ Leben: 5
 
 Text: Der Kavallerist ist eine sehr starke Person.
 
-Voraussetzung: Der eigene Held darf maximal 10 Lifepoints haben.
+Voraussetzung: Der eigene Held darf maximal 8 Lifepoints haben.
