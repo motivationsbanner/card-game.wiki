@@ -110,3 +110,8 @@ Min amount of hand cards
 * handMinAmount(minAmount)
 * playerHandMinAmount(minAmount)
 * enemyHandMinAmount(minAmount)
+
+***
+Having more cards than the opponent
+enemyMoreCards()
+playerMoreCards()
