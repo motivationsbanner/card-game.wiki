@@ -30,6 +30,7 @@ The content of this wiki is:
 * [Armbrustschütze](https://github.com/card-game-dev/card-game/wiki/Armbrustsch%C3%BCtze)
 * [Hofnarr](https://github.com/card-game-dev/card-game/wiki/Hofnarr)
 * [Pirat](https://github.com/card-game-dev/card-game/wiki/Pirat)
+* [Dieb](https://github.com/card-game-dev/card-game/wiki/Dieb)
 
 ## Zauber
 * [Schildwand](https://github.com/card-game-dev/card-game/wiki/Schildwand)
