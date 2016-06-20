@@ -4,4 +4,4 @@ Hier kommen alle Fernkampf Minions:
 * [Armbrustschütze](https://github.com/card-game-dev/card-game/wiki/Armbrustsch%C3%BCtze)
 * [Hofnarr](https://github.com/card-game-dev/card-game/wiki/Hofnarr)
 * [Pirat](https://github.com/card-game-dev/card-game/wiki/Pirat)
-* [https://github.com/card-game-dev/card-game/wiki/Dieb](Dieb)
+* [Dieb](https://github.com/card-game-dev/card-game/wiki/Dieb)
