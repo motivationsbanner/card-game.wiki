@@ -113,5 +113,5 @@ Min amount of hand cards
 
 ***
 Having more cards than the opponent
-enemyMoreCards()
-playerMoreCards()
+* enemyMoreCards()
+* playerMoreCards()
