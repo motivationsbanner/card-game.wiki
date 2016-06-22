@@ -8,3 +8,4 @@ Hier sind alle Nahkampf Minions aufgeführt:
 * [Nashornreiter](https://github.com/card-game-dev/card-game/wiki/Nashornreiter)
 * [Schwertkämpfer](https://github.com/card-game-dev/card-game/wiki/Schwertk%C3%A4mpfer)
 * [Soldat](https://github.com/card-game-dev/card-game/wiki/Soldat)
+* [Ceoy](https://github.com/motivationsbanner/card-game/wiki/Ceoy)
